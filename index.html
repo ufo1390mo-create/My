@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>برای تو ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+
+    background:
+    radial-gradient(
+        circle at top,
+        #3b102e 0%,
+        #160b1b 45%,
+        #050509 100%
+    );
+
+    color:white;
+}
+
+.container{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    position:relative;
+}
+
+.card{
+    width:min(700px,95%);
+
+    padding:45px 30px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.07);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 0 60px rgba(255,0,120,.18),
+    inset 0 0 30px rgba(255,255,255,.03);
+
+    animation:appear 1.5s ease;
+
+    z-index:5;
+}
+
+.heart{
+    font-size:80px;
+
+    animation:beat 1.2s infinite;
+
+    filter:
+    drop-shadow(0 0 25px #ff176b);
+}
+
+h1{
+    margin:20px 0 15px;
+
+    font-size:38px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #ff4f91,
+        #fff,
+        #ff4f91
+    );
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+}
+
+p{
+    font-size:18px;
+
+    line-height:2;
+
+    color:#eee;
+}
+
+.highlight{
+    color:#ff6b9d;
+
+    font-weight:bold;
+}
+
+.question{
+    margin-top:25px;
+
+    font-size:27px;
+
+    font-weight:bold;
+
+    color:white;
+}
+
+.buttons{
+    margin-top:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+}
+
+button{
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    color:white;
+
+    transition:
+    transform .35s,
+    opacity .35s,
+    padding .35s,
+    font-size .35s;
+}
+
+.yes{
+    background:
+    linear-gradient(
+        135deg,
+        #ff176b,
+        #9b2cff
+    );
+
+    box-shadow:
+    0 8px 30px rgba(255,0,110,.35);
+}
+
+.no{
+    background:#29232c;
+
+    border:1px solid #555;
+}
+
+button:hover{
+    box-shadow:
+    0 10px 40px rgba(255,0,110,.55);
+}
+
+.counter{
+    margin-top:18px;
+
+    color:#999;
+
+    font-size:13px;
+}
+
+#message{
+    display:none;
+
+    margin-top:25px;
+
+    animation:fade .8s ease;
+}
+
+.floating-heart{
+    position:absolute;
+
+    bottom:-50px;
+
+    font-size:20px;
+
+    animation:float 7s linear infinite;
+
+    opacity:.7;
+}
+
+.final-heart{
+    position:fixed;
+
+    top:-50px;
+
+    z-index:50;
+
+    pointer-events:none;
+
+    animation:rain linear forwards;
+}
+
+@keyframes beat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.18);
+    }
+}
+
+@keyframes appear{
+
+    from{
+        opacity:0;
+
+        transform:
+        translateY(50px)
+        scale(.9);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+    }
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+
+        transform:
+        translateY(15px);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+@keyframes float{
+
+    0%{
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+        opacity:0;
+    }
+
+    20%{
+        opacity:.8;
+    }
+
+    100%{
+        transform:
+        translateY(-110vh)
+        rotate(360deg);
+
+        opacity:0;
+    }
+}
+
+@keyframes rain{
+
+    0%{
+        transform:
+        translateY(-10vh)
+        rotate(0deg);
+
+        opacity:1;
+    }
+
+    100%{
+        transform:
+        translateY(115vh)
+        rotate(720deg);
+
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- قلب‌های پس‌زمینه -->
+
+    <div class="floating-heart"
+    style="left:8%;animation-delay:0s;">
+    ❤️
+    </div>
+
+    <div class="floating-heart"
+    style="left:20%;animation-delay:2s;">
+    💗
+    </div>
+
+    <div class="floating-heart"
+    style="left:35%;animation-delay:4s;">
+    💕
+    </div>
+
+    <div class="floating-heart"
+    style="left:55%;animation-delay:1s;">
+    ❤️
+    </div>
+
+    <div class="floating-heart"
+    style="left:72%;animation-delay:3s;">
+    💖
+    </div>
+
+    <div class="floating-heart"
+    style="left:88%;animation-delay:5s;">
+    💗
+    </div>
+
+
+    <!-- صفحه اصلی -->
+
+    <div class="card" id="mainCard">
+
+        <div class="heart">
+            🥺❤️
+        </div>
+
+        <h1>
+            این صفحه فقط برای توئه
+        </h1>
+
+        <p>
+
+            شاید یه وقتایی اشتباه کنم،
+            شاید یه حرفی بزنم که ناراحتت کنه...
+
+            <br>
+
+            ولی یه چیز رو هیچ‌وقت نمی‌خوام:
+
+            <br>
+
+            اینکه
+            <span class="highlight">
+                دلت از من بگیره.
+            </span>
+
+        </p>
+
+        <p>
+
+            من اومدم اینجا فقط یه چیز بگم...
+
+            <br>
+
+            <span class="highlight">
+                ببخشید ❤️
+            </span>
+
+            <br>
+
+            واقعاً امیدوارم دیگه ازم ناراحت نباشی
+            و دوباره باهم خوب باشیم.
+
+        </p>
+
+
+        <div class="question">
+            با من آشتی می‌کنی؟ 🥺❤️
+        </div>
+
+
+        <div class="buttons">
+
+            <button
+                class="yes"
+                id="yesBtn"
+                onclick="yesClick()">
+
+                آره ❤️
+
+            </button>
+
+
+            <button
+                class="no"
+                id="noBtn"
+                onclick="noClick()">
+
+                نه 😐
+
+            </button>
+
+        </div>
+
+
+        <div
+        class="counter"
+        id="counter">
+
+            یه جواب خوب بده دیگه 🥺
+
+        </div>
+
+    </div>
+
+
+    <!-- پیام بعد از آره -->
+
+    <div
+    class="card"
+    id="messageCard"
+    style="display:none;">
+
+        <div class="heart">
+            💖
+        </div>
+
+        <h1>
+            ببخشید ❤️
+        </h1>
+
+        <p>
+
+            واقعاً بابت ناراحتی‌ای که
+            برات درست کردم معذرت می‌خوام 🥺
+
+            <br><br>
+
+            امیدوارم دیگه ازم ناراحت نباشی
+            و دوباره باهم خوب و خوش باشیم.
+
+            <br><br>
+
+            نمی‌خوام بینمون ناراحتی بمونه.
+
+            <br><br>
+
+            <span class="highlight">
+                دوستت دارم و دلم نمی‌خواد
+                هیچ‌وقت دلت رو بشکنم ❤️
+            </span>
+
+            <br><br>
+
+            امیدوارم دوباره با من بخندی،
+            با من حرف بزنی و کنارم بمونی 🫂❤️
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+let noCount = 0;
+
+
+/* وقتی نه زده میشه */
+
+function noClick(){
+
+    noCount++;
+
+    const no =
+    document.getElementById("noBtn");
+
+    const yes =
+    document.getElementById("yesBtn");
+
+    const counter =
+    document.getElementById("counter");
+
+
+    /* کوچیک شدن دکمه نه */
+
+    let noSize =
+    Math.max(
+        0.05,
+        1 - noCount * 0.15
+    );
+
+    no.style.transform =
+    `scale(${noSize})`;
+
+
+    /* بزرگ شدن دکمه آره */
+
+    let yesSize =
+    1 + noCount * 0.18;
+
+    yes.style.transform =
+    `scale(${yesSize})`;
+
+
+    const texts = [
+
+        "مطمئنی؟ 🥺",
+
+        "یه بار دیگه فکر کن ❤️",
+
+        "دلم می‌خواد آشتی کنیم 😭",
+
+        "نه داره کوچیک‌تر میشه 😂",
+
+        "دیگه خیلی کوچیک شد 😭",
+
+        "فقط آره مونده 🥺❤️"
+
+    ];
+
+
+    counter.innerText =
+    texts[
+        Math.min(
+            noCount - 1,
+            texts.length - 1
+        )
+    ];
+
+
+    /* آخرش نه تقریباً ناپدید میشه */
+
+    if(noCount >= 6){
+
+        no.style.opacity="0";
+
+        no.style.pointerEvents="none";
+
+        yes.style.transform =
+        "scale(2.5)";
+
+        counter.innerText =
+        "خب دیگه... آره رو بزن ❤️😂";
+    }
+
+}
+
+
+/* وقتی آره زده میشه */
+
+function yesClick(){
+
+    document
+    .getElementById("mainCard")
+    .style.display="none";
+
+
+    document
+    .getElementById("messageCard")
+    .style.display="block";
+
+
+    heartRain();
+
+}
+
+
+/* بارون قلب */
+
+function heartRain(){
+
+    const hearts = [
+
+        "❤️",
+        "💗",
+        "💕",
+        "💖",
+        "💘",
+        "💝",
+        "💞",
+        "🥰"
+
+    ];
+
+
+    for(let i=0;i<120;i++){
+
+        const heart =
+        document.createElement("div");
+
+
+        heart.className =
+        "final-heart";
+
+
+        heart.innerText =
+        hearts[
+            Math.floor(
+                Math.random() *
+                hearts.length
+            )
+        ];
+
+
+        heart.style.left =
+        Math.random()*100+"vw";
+
+
+        heart.style.fontSize =
+        (15 + Math.random()*35)+"px";
+
+
+        heart.style.animationDuration =
+        (2 + Math.random()*4)+"s";
+
+
+        heart.style.animationDelay =
+        Math.random()*2+"s";
+
+
+        document.body.appendChild(
+            heart
+        );
+
+
+        setTimeout(()=>{
+
+            heart.remove();
+
+        },7000);
+
+    }
+
+}
+
+</script>
+
+</body>
+  </html>
